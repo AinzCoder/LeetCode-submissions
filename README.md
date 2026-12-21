@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0692-top-k-frequent-words) |
 | [1480-running-sum-of-1d-array](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,4 +39,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
