@@ -42,4 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1109-corporate-flight-bookings) |
 | [1480-running-sum-of-1d-array](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1732-find-the-highest-altitude) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0707-design-linked-list) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
