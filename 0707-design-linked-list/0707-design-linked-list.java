@@ -103,8 +103,8 @@ public class MyLinkedList{
     private Node tail;
 
     public MyLinkedList(){
-        head = new Node(-1);
-        tail = new Node(-1);
+        head = new Node(0);
+        tail = new Node(0);
         head.next = tail;
         tail.prev = head;
     }
