@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0692-top-k-frequent-words) |
 | [1109-corporate-flight-bookings](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1109-corporate-flight-bookings) |
+| [1472-design-browser-history](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1472-design-browser-history) |
 | [1480-running-sum-of-1d-array](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
@@ -46,8 +47,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0707-design-linked-list) |
+| [1472-design-browser-history](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1472-design-browser-history) |
 ## Design
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0707-design-linked-list) |
+| [1472-design-browser-history](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1472-design-browser-history) |
+## Stack
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1472-design-browser-history) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
