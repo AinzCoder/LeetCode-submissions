@@ -13,10 +13,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0692-top-k-frequent-words) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/AinzCoder/LeetCode-submissions/tree/master/0692-top-k-frequent-words) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AinzCoder/LeetCode-submissions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Trie
 |  |
 | ------- |
